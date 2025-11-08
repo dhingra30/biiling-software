@@ -1,0 +1,269 @@
+{
+  "menu": [
+    {
+      "id": 1762340718634,
+      "name": "Special Basket Pizza",
+      "price": 150,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340737881,
+      "name": "Special Basket Pizza (Spicy)",
+      "price": 160,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340753050,
+      "name": "Chatpati Bhelpuri",
+      "price": 120,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340768394,
+      "name": "Grilled Butter Toastie",
+      "price": 90,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340789494,
+      "name": "Tawa Makhan Bread",
+      "price": 90,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340809173,
+      "name": "Peanut Butter Grilled Sandwich",
+      "price": 120,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340829873,
+      "name": "Juicy Spicy Aaloo Sandwich",
+      "price": 180,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340845901,
+      "name": "Cheezy Squeezy Sandwich",
+      "price": 120,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340858852,
+      "name": "Plain Salted Fries",
+      "price": 110,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340870928,
+      "name": "Chatpata Masala Fries",
+      "price": 130,
+      "category": "Snacks"
+    },
+    {
+      "id": 1762340909077,
+      "name": "Plain Maggi",
+      "price": 99,
+      "category": "Other"
+    },
+    {
+      "id": 1762340921132,
+      "name": "Mast Masala Maggi",
+      "price": 150,
+      "category": "Other"
+    },
+    {
+      "id": 1762340938084,
+      "name": "Vegetable Maggi",
+      "price": 170,
+      "category": "Other"
+    },
+    {
+      "id": 1762340960153,
+      "name": "Pahado Wali Maggi",
+      "price": 160,
+      "category": "Other"
+    },
+    {
+      "id": 1762341003574,
+      "name": "Twisty Lemon Iced Tea",
+      "price": 120,
+      "category": "Other"
+    },
+    {
+      "id": 1762341036295,
+      "name": "Fog's Classic Cold Coffee",
+      "price": 199,
+      "category": "Other"
+    },
+    {
+      "id": 1762341063485,
+      "name": "Hazelnut Coffee Bliss",
+      "price": 220,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762341076982,
+      "name": "Frosted Oreo Shake",
+      "price": 199,
+      "category": "Other"
+    },
+    {
+      "id": 1762341091463,
+      "name": "Berrylicious Strawberry Shake",
+      "price": 190,
+      "category": "Other"
+    },
+    {
+      "id": 1762341104244,
+      "name": "Kitkat Break Shake",
+      "price": 199,
+      "category": "Other"
+    },
+    {
+      "id": 1762341119374,
+      "name": "Royale Raj Bhog Shake",
+      "price": 190,
+      "category": "Other"
+    },
+    {
+      "id": 1762341136907,
+      "name": "Choco Bliss Shake",
+      "price": 210,
+      "category": "Other"
+    },
+    {
+      "id": 1762341150357,
+      "name": "Crunchy Hazelnut Shake",
+      "price": 210,
+      "category": "Other"
+    },
+    {
+      "id": 1762341165122,
+      "name": "Gharwali Masala Chai",
+      "price": 99,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762341175872,
+      "name": "Himalyan Green Tea",
+      "price": 90,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762413953025,
+      "name": "Moroccan Peppermint Tea",
+      "price": 95,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762414044956,
+      "name": "Londoner's Hot Chocolate",
+      "price": 150,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762414061206,
+      "name": "Fog's Spl. Hot Coffee",
+      "price": 160,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762414074386,
+      "name": "Classic Cappuccino",
+      "price": 170,
+      "category": "Coffee"
+    },
+    {
+      "id": 1762414091773,
+      "name": "Vanilla Icecream",
+      "price": 80,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414109947,
+      "name": "Strawberry Icecream",
+      "price": 80,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414129775,
+      "name": "Chocolate Icecream",
+      "price": 85,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414143557,
+      "name": "Gulab Jamun 2pcs",
+      "price": 100,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414167973,
+      "name": "Fog's Special Aahfogaato",
+      "price": 150,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414185557,
+      "name": "Fog's Nutella Waffle",
+      "price": 130,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414207456,
+      "name": "Icey Vanilla Choco Waffle",
+      "price": 150,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414217640,
+      "name": "Water",
+      "price": 50,
+      "category": "Other"
+    },
+    {
+      "id": 1762414227157,
+      "name": "Coke",
+      "price": 60,
+      "category": "Other"
+    },
+    {
+      "id": 1762414239873,
+      "name": "Fanta",
+      "price": 60,
+      "category": "Other"
+    },
+    {
+      "id": 1762414260135,
+      "name": "Limca",
+      "price": 60,
+      "category": "Other"
+    },
+    {
+      "id": 1762414269401,
+      "name": "Sprite",
+      "price": 60,
+      "category": "Dessert"
+    },
+    {
+      "id": 1762414280665,
+      "name": "Bottled Coconut Water",
+      "price": 60,
+      "category": "Coffee"
+    }
+  ],
+  "sales": [],
+  "tableOrders": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": []
+  },
+  "nextBillNo": 10
+}
